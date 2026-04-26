@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Kansai Slow-Drive: Flowers & Cats</title>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header class="header">
+      <div class="header-title">
+        <h1>Kansai Slow-Drive: Flowers & Cats</h1>
+        <p class="dates">05.24 - 05.31</p>
+      </div>
+      <div class="header-actions">
+        <button id="exportBtn" class="btn small">匯出行程</button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="itineraryView" class="view"></section>
+      <section id="guideView" class="view" style="display:none"></section>
+      <section id="weatherView" class="view" style="display:none"></section>
+    </main>
+
+    <nav class="bottom-nav">
+      <button data-tab="itinerary" class="tab active">📅 行程</button>
+      <button data-tab="guide" class="tab">🧰 指南</button>
+      <button data-tab="weather" class="tab">☀️ 天氣</button>
+    </nav>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+:root{
+  --bg-1: #f6fbf8; /* soft */
+  --grass:#9bd9a9; /*嫩草綠*/
+  --lavender:#c9b3e6; /*薰衣草紫*/
+  --sky:#7ec8e3; /*天空藍*/
+  --card:#ffffff;
+  --muted:#6b7280;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Zen Maru Gothic', Inter, Arial, sans-serif;background:linear-gradient(180deg,var(--bg-1),#f0fbff);-webkit-font-smoothing:antialiased;color:#0f172a}
+.app-shell{max-width:720px;margin:0 auto;padding-bottom:92px}
+.header{display:flex;align-items:center;justify-content:space-between;padding:14px 16px}
+.header-title h1{margin:0;font-size:18px}
+.header-title .dates{margin:2px 0 0 0;color:var(--muted);font-size:13px}
+.view{padding:8px 12px 120px}
+/* aesthetic background: subtle paw + flowers */
+body::before{content:'';position:fixed;inset:0;background-image:radial-gradient(circle at 10% 10%, rgba(158,185,130,0.06) 0, rgba(158,185,130,0.06) 8%, transparent 8%), radial-gradient(circle at 90% 80%, rgba(201,179,230,0.04) 0, rgba(201,179,230,0.04) 8%, transparent 8%);pointer-events:none;z-index:0}
+.card{background:var(--card);border-radius:14px;padding:12px;box-shadow:0 6px 18px rgba(2,6,23,0.06);margin-bottom:12px}
+.day-selector{display:flex;gap:8px;overflow:auto;padding:8px 4px}
+.chip{flex:0 0 auto;padding:8px 12px;border-radius:999px;background:#fff;border:1px solid #eef2f7;font-size:14px}
+.chip.is-on{background:linear-gradient(90deg,var(--grass),var(--lavender));color:#083344;border:none}
+.place-card{display:flex;gap:10px;align-items:flex-start}
+.place-card .meta{flex:1}
+.badges{display:flex;gap:6px;margin:6px 0}
+.badge{padding:4px 6px;border-radius:999px;font-size:12px;color:#fff}
+.badge.food{background:#ff7a7a}
+.badge.cat{background:#ffb86b}
+.badge.flower{background:#c084fc}
+.badge.onsen{background:#60a5fa}
+.badge.shop{background:#f59e0b}
+.tag{display:inline-block;padding:4px 6px;border-radius:6px;background:#eef2f7;font-size:12px;color:var(--muted);margin-right:6px}
+.actions{display:flex;gap:8px;margin-top:8px}
+.btn{background:#fff;border:1px solid #e6eef5;padding:8px 10px;border-radius:10px}
+.btn.small{padding:6px 8px;font-size:13px}
+.footer-metrics{display:flex;gap:12px;align-items:center;margin-top:8px}
+.metric{background:linear-gradient(180deg,#fff,#fbfffb);padding:8px;border-radius:10px;font-size:13px;color:var(--muted);display:flex;flex-direction:column;align-items:flex-start}
+.metric strong{font-size:16px;color:#063047}
+.bottom-nav{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;background:linear-gradient(90deg,var(--grass),var(--lavender));padding:8px;border-radius:999px;display:flex;gap:8px;box-shadow:0 10px 30px rgba(2,6,23,0.12);z-index:1200}
+.bottom-nav .tab{background:transparent;border:none;padding:10px 14px;border-radius:999px;font-size:15px;color:#04303a}
+.bottom-nav .tab.active{background:rgba(255,255,255,0.9)}
+/* packing list */
+.pack-list{display:flex;flex-direction:column;gap:8px}
+.pack-item{display:flex;align-items:center;gap:8px;padding:8px;border-radius:8px;background:#fff}
+.pack-item input[type=number]{width:56px}
+.packing-controls{display:flex;gap:8px;margin-top:6px}
+/* weather */
+.weather-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+.weather-card{padding:10px;border-radius:12px;background:linear-gradient(180deg,#fff,#f7fbff);box-shadow:0 6px 14px rgba(2,6,23,0.06)}
+.small-muted{font-size:12px;color:var(--muted)}
+.photo-thumb{width:68px;height:56px;object-fit:cover;border-radius:8px;border:1px solid #eee}
+.link-muted{color:#0b6b73;text-decoration:none}
+@media (min-width:720px){.app-shell{padding-left:16px;padding-right:16px}}
